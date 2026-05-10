@@ -1,0 +1,21 @@
+{
+  "name": "FFT 소리 분석기",
+  "short_name": "FFT 분석기",
+  "description": "실시간 푸리에 변환(FFT) 소리 시각화 앱",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#050a12",
+  "theme_color": "#050a12",
+  "lang": "ko",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["utilities", "music"],
+  "screenshots": []
+}
